@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#102744" />
+  <meta name="description" content="Target Quest — a gamified learning and progress companion for one Boys' Brigade company." />
+  <title>Target Quest | BB Member Hub</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v13.5a3.5 3.5 0 0 0 7 0V15"/><path d="M9 6h6M5 19l2.2 1.4A9 9 0 0 0 12 22a9 9 0 0 0 4.8-1.6L19 19"/><path d="M12 3 9.5 5.5M12 3l2.5 2.5M5 19l-2-2M19 19l2-2"/></svg>
+      </div>
+      <div><div class="brand-title">TARGET QUEST</div><div class="brand-sub">BB Member Hub</div></div>
+    </div>
+    <div class="company-label">Your company</div>
+    <nav class="nav-list">
+      <button class="nav-btn active" data-view="dashboard" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="5" rx="2"/><rect x="13" y="10" width="8" height="11" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/></svg>Dashboard</button>
+      <button class="nav-btn" data-view="missions"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4.5A2.5 2.5 0 0 1 7.5 2H20v17H7.5A2.5 2.5 0 0 0 5 21.5z"/><path d="M5 4.5v17M9 7h7M9 11h7"/></svg>Mission Map</button>
+      <button class="nav-btn" data-view="quiz"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M9.6 9a2.5 2.5 0 1 1 4.3 1.7c-1 .9-1.9 1.3-1.9 2.8M12 17h.01"/></svg>Quiz Arena</button>
+      <button class="nav-btn" data-view="achievements"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H4v2a4 4 0 0 0 4 4M16 6h4v2a4 4 0 0 1-4 4M12 13v5M8 21h8M9 18h6"/></svg>Achievements</button>
+      <button class="nav-btn" data-view="progress"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19V5M4 19h17"/><path d="m7 15 4-4 3 2 6-7"/></svg>My Progress</button>
+    </nav>
+    <div class="sidebar-spacer"></div>
+    <div class="sidebar-tip">
+      <div class="tip-icon"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1m-8.6 8.6-2.1 2.1"/><circle cx="12" cy="12" r="4"/></svg></div>
+      <strong>Small steps. Big growth.</strong><p>Keep showing up, keep learning, and encourage your team along the way.</p>
+    </div>
+    <div class="profile-mini"><div class="avatar">R</div><div><div class="profile-name">BB Recruit</div><div class="profile-role">Member · Demo account</div></div></div>
+  </aside>
+  <div class="mobile-scrim" id="scrim"></div>
+  <main class="main">
+    <header class="topbar">
+      <div class="top-left">
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+        <div><div class="eyebrow">BOYS' BRIGADE · MEMBER SPACE</div><div class="top-title" id="topTitle">Your dashboard</div></div>
+      </div>
+      <div class="top-right">
+        <div class="company-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 10h.01M15 10h.01M9 14h.01M15 14h.01M10 21v-4h4v4"/></svg><span id="companyName">Your BB Company</span></div>
+        <div class="xp-chip"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.5 6.2L21 9l-4.8 4.5 1.3 6.5L12 16.7 6.5 20l1.3-6.5L3 9l6.5-.8L12 2z"/></svg><span id="topXp">0 XP</span></div>
+      </div>
+    </header>
+    <div class="content">
+      <section class="view active" id="view-dashboard" aria-labelledby="dashboard-title">
+        <div class="welcome-row"><div><h1 id="dashboard-title">Hey, Recruit! <span aria-hidden="true">✦</span></h1><p>Your next step starts right here. Ready to make progress?</p></div><div class="date-pill" id="todayDate">Your BB journey, one step at a time</div></div>
+        <div class="dashboard-grid">
+          <div class="hero">
+            <div class="hero-kicker"><span>✦</span> Your target award journey</div>
+            <h2>Learn with purpose.<br>Grow with your team.</h2>
+            <p>Take on bite-sized missions, test what you know, and build good habits as you work towards your Target Award.</p>
+            <div class="hero-actions"><button class="btn btn-gold" data-go="missions">Explore missions <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button><button class="btn btn-outline-light" data-go="quiz">Play a quick quiz</button></div>
+            <div class="hero-emblem" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M31 7v34a9 9 0 0 0 18 0v-4"/><path d="M25 14h12M31 7l-5 5m5-5 5 5M11 44l7 6a22 22 0 0 0 26 0l7-6M11 44l-5-6m45 6 6-6"/><path d="M31 41a9 9 0 0 1-9 9"/></svg></div>
+          </div>
+          <div class="progress-card">
+            <div class="card-heading"><h3>Journey overview</h3><span class="muted-small">Your activity</span></div>
+            <div class="progress-ring" id="progressRing"><div class="ring-value" id="progressPercent">0%<span>MISSIONS SENT</span></div></div>
+            <p><strong id="submittedCount">0 of 5</strong> sample missions submitted</p>
+            <div class="progress-note"><span>✦</span> Officer review still required</div>
+          </div>
+        </div>
+        <div class="stats-grid">
+          <div class="card stat-card"><div class="stat-icon icon-gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m12 2 2.5 6.2L21 9l-4.8 4.5 1.3 6.5L12 16.7 6.5 20l1.3-6.5L3 9l6.5-.8L12 2z"/></svg></div><div><div class="stat-number" id="statXp">0</div><div class="stat-label">Practice XP earned</div></div></div>
+          <div class="card stat-card"><div class="stat-icon icon-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4.5A2.5 2.5 0 0 1 7.5 2H20v17H7.5A2.5 2.5 0 0 0 5 21.5zM5 4.5v17M9 7h7"/></svg></div><div><div class="stat-number" id="statMissions">0/5</div><div class="stat-label">Missions submitted</div></div></div>
+          <div class="card stat-card"><div class="stat-icon icon-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m12 3 2.2 5.2L20 10l-4.3 4 .9 5.7-4.6-2.8-4.6 2.8.9-5.7L4 10l5.8-1.8L12 3z"/><path d="m9.5 12 1.7 1.7 3.5-3.5"/></svg></div><div><div class="stat-number" id="statBadges">0</div><div class="stat-label">Achievements unlocked</div></div></div>
+          <div class="card stat-card"><div class="stat-icon icon-purple"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><div class="stat-number" id="statQuiz">0/3</div><div class="stat-label">Quiz questions correct</div></div></div>
+        </div>
+        <div class="lower-grid">
+          <div>
+            <div class="section-row"><div class="section-heading"><h2>Your next missions</h2><p>Choose one small step to get started.</p></div><button class="text-btn" data-go="missions">View all missions →</button></div>
+            <div class="mission-list" id="dashboardMissionList"></div>
+          </div>
+          <div class="side-stack">
+            <div class="challenge-card"><div class="challenge-top"><div class="challenge-icon"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1m-8.6 8.6-2.1 2.1"/><circle cx="12" cy="12" r="4"/></svg></div><span class="muted-small">QUICK CHALLENGE</span></div><h3>Be a team encourager</h3><p>Think of one practical way to encourage a fellow member at your next BB activity.</p><button class="text-btn" data-go="missions">See teamwork mission →</button></div>
+            <div class="card notice-card"><div class="notice-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></svg><div><strong>A note about your award</strong><p>This demo tracks learning activity only. An authorised BB officer must check and confirm official Target Award requirements.</p></div></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="view" id="view-missions" aria-labelledby="missions-title">
+        <div class="page-header"><div><h1 id="missions-title">Mission Map</h1><p class="page-intro">Pick a mission, learn something useful, and send it for officer review.</p></div><div class="date-pill">5 sample missions</div></div>
+        <div class="filter-row" id="missionFilters"><button class="filter-btn active" data-filter="all">All missions</button><button class="filter-btn" data-filter="not-started">Not started</button><button class="filter-btn" data-filter="pending">Sent for review</button></div>
+        <div class="missions-grid" id="missionsGrid"></div>
+        <div class="footnote">These are illustrative starter activities, not an official Target Award syllabus. Your company should replace or edit them using its current approved handbook and instructions from BB officers.</div>
+      </section>
+
+      <section class="view" id="view-quiz" aria-labelledby="quiz-title">
+        <div class="page-header"><div><h1 id="quiz-title">Quiz Arena</h1><p class="page-intro">A quick knowledge check. Learn from every answer — it's all part of the journey.</p></div><div class="date-pill">3 practice questions</div></div>
+        <div class="quiz-layout">
+          <div class="card quiz-card" id="quizCard">
+            <div class="card-heading"><span class="quiz-question-count" id="quizCount">QUESTION 1 OF 3</span><span class="mission-reward">+10 XP per correct answer</span></div>
+            <div class="quiz-progress-line"><span id="quizProgressBar"></span></div>
+            <div id="quizQuestionArea">
+              <h2 class="quiz-question" id="quizQuestion">What is a helpful way to show teamwork during a group activity?</h2>
+              <div class="answer-list" id="answerList"></div>
+              <div class="quiz-footer"><div class="feedback" id="quizFeedback" aria-live="polite">Choose the answer you think is best.</div><button class="btn btn-blue btn-small" id="quizNext" disabled>Check answer</button></div>
+            </div>
+          </div>
+          <aside class="card quiz-side"><h3>How the arena works</h3><div class="quiz-rule"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v18M3 12h18"/></svg><span>Choose one answer for each question.</span></div><div class="quiz-rule"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m5 12 4 4L19 6"/></svg><span>Read the explanation after you check your answer.</span></div><div class="quiz-rule"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m12 2 2.5 6.2L21 9l-4.8 4.5 1.3 6.5L12 16.7 6.5 20l1.3-6.5L3 9l6.5-.8L12 2z"/></svg><span>Earn practice XP for correct answers. You can replay the quiz.</span></div><div class="footnote">Practice questions only. They do not replace formal instruction or officer assessment.</div></aside>
+        </div>
+      </section>
+
+      <section class="view" id="view-achievements" aria-labelledby="achievements-title">
+        <div class="page-header"><div><h1 id="achievements-title">Achievements</h1><p class="page-intro">Every step counts. Unlock keepsakes as you explore the missions.</p></div><div class="date-pill" id="achievementCount">0 unlocked</div></div>
+        <div class="achievement-grid" id="achievementGrid"></div>
+      </section>
+
+      <section class="view" id="view-progress" aria-labelledby="progress-title">
+        <div class="page-header"><div><h1 id="progress-title">My Progress</h1><p class="page-intro">A clear view of your activity and what still needs an officer's attention.</p></div><button class="btn btn-outline-light" style="background:#fff;color:#5e7186;border:1px solid var(--line)" id="resetProgress">Reset demo progress</button></div>
+        <div class="progress-summary">
+          <div class="card summary-card"><div class="muted-small">PRACTICE XP</div><div class="big" id="progressXp">0</div><div class="muted-small">Earned from demo activities</div></div>
+          <div class="card summary-card"><div class="muted-small">SUBMITTED MISSIONS</div><div class="big" id="progressSubmitted">0 / 5</div><div class="muted-small">Awaiting officer review</div></div>
+        </div>
+        <div class="section-row"><div class="section-heading"><h2>Mission activity</h2><p>Submission status for each sample mission.</p></div></div>
+        <div class="card progress-table"><div class="progress-table-head"><span>Mission</span><span>Status</span><span>Practice XP</span></div><div id="progressRows"></div></div>
+        <div class="footnote"><strong>Official award status:</strong> Not assessed in this prototype. Completing a website activity does not mean a Target Award requirement has been met. Your authorised officer should verify each requirement against the current approved syllabus.</div>
+      </section>
+    </div>
+  </main>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js" defer></script>
+</body>
+</html>
